@@ -38,7 +38,7 @@
     <spring-cloud.version>2022.0.0-M2</spring-cloud.version>
 
     <micrometer.prometheus>0.9.0</micrometer.prometheus>
-    <r2dbc.mariadb.version>0.8.2-alpha2</r2dbc.mariadb.version>
+    <r2dbc.mariadb.version>1.4.1</r2dbc.mariadb.version>
     <!--    <mybatis-spring-boot.version>2.1.1</mybatis-spring-boot.version>-->
     <!--    <zipkin.brave.instrumentation>5.9.0</zipkin.brave.instrumentation>-->
   </properties>
